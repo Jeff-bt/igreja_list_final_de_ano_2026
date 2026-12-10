@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lista de Fim de Ano 2026 – Igreja de Deus MPE</title>
+  <meta name="description" content="Escolha o prato que você vai levar para a confraternização de fim de ano.">
+  <meta property="og:title" content="Lista de Fim de Ano 2026 – Igreja de Deus MPE">
+  <meta property="og:description" content="Escolha o prato que você vai levar para a confraternização.">
+  <meta property="og:image" content="assets/logo.png">
+  <meta name="theme-color" content="#EFE8DC">
+  <link rel="icon" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Nunito:wght@400;600;700;800;900&display=swap">
+  <link rel="stylesheet" href="css/style.css?v=5">
+</head>
+<body>
+  <header class="topo">
+    <!-- Ilustrações de colagem (decorativas, escondidas de leitores de tela) -->
+    <svg class="deco deco--cruz" viewBox="0 0 40 64" aria-hidden="true">
+      <path d="M20 4v56M7 19h26" />
+    </svg>
+    <svg class="deco deco--peixe" viewBox="0 0 64 32" aria-hidden="true">
+      <path d="M4 16C14 3 34 3 46 16 34 29 14 29 4 16Zm42 0 12-10m-12 10 12 10" />
+    </svg>
+    <span class="deco deco--pontos" aria-hidden="true"></span>
+    <svg class="deco deco--coroa" viewBox="0 0 48 48" aria-hidden="true">
+      <circle cx="24" cy="24" r="23" />
+      <path d="M12 31 10 17l8 7 6-10 6 10 8-7-2 14Z" />
+    </svg>
+    <svg class="deco deco--trigo" viewBox="0 0 40 80" aria-hidden="true">
+      <path class="caule" d="M20 78V14" />
+      <g class="graos">
+        <ellipse cx="14" cy="22" rx="4" ry="8" transform="rotate(-30 14 22)" />
+        <ellipse cx="26" cy="22" rx="4" ry="8" transform="rotate(30 26 22)" />
+        <ellipse cx="14" cy="36" rx="4" ry="8" transform="rotate(-30 14 36)" />
+        <ellipse cx="26" cy="36" rx="4" ry="8" transform="rotate(30 26 36)" />
+        <ellipse cx="14" cy="50" rx="4" ry="8" transform="rotate(-30 14 50)" />
+        <ellipse cx="26" cy="50" rx="4" ry="8" transform="rotate(30 26 50)" />
+        <ellipse cx="20" cy="10" rx="3.5" ry="7" />
+      </g>
+    </svg>
+
+    <svg class="deco deco--belem c-mostarda" aria-hidden="true"><use href="#f-belem"/></svg>
+    <svg class="deco deco--coracao c-mostarda" aria-hidden="true"><use href="#f-coracao"/></svg>
+    <svg class="deco deco--oliveira c-oliva" aria-hidden="true"><use href="#f-oliveira"/></svg>
+
+    <img class="topo__logo" src="assets/logo.png" alt="Logo Igreja de Deus MPE" width="80" height="80">
+    <p class="topo__igreja">Igreja de Deus MPE</p>
+
+    <!-- Faixa de pincel preto com o título (peça central da colagem) -->
+    <div class="pincel">
+      <h1 class="topo__titulo">
+        <span class="topo__linha1" id="titulo-evento">Confraternização</span>
+        <span class="topo__linha2" id="subtitulo-evento">de fim de ano</span>
+      </h1>
+    </div>
+    <div class="fita"><span id="ano-evento">2026</span></div>
+
+    <p class="topo__script">
+      escolha o que vai levar
+      <svg class="coracao" viewBox="0 0 24 22" aria-hidden="true">
+        <path d="M12 21S1.5 14 1.5 7.2A5 5 0 0 1 12 5a5 5 0 0 1 10.5 2.2C22.5 14 12 21 12 21Z" />
+      </svg>
+    </p>
+
+    <figure class="versiculo">
+      <blockquote>Provai e vede que o Senhor é bom</blockquote>
+      <figcaption>Salmos 34:8</figcaption>
+    </figure>
+
+    <p class="topo__quando" id="quando-evento" hidden></p>
+    <p class="topo__sub">Toque em <b>Eu levo</b> num prato da lista ou escreva outro. Pode escolher <b>mais de um</b>! Assim a mesa fica completa e variada.</p>
+  </header>
+
+  <main class="conteudo">
+    <p class="aviso aviso--demo" id="aviso-demo" hidden>
+      <b>Modo demonstração:</b> as escolhas ficam só neste navegador.
+    </p>
+
+    <section class="cartao cartao--nome">
+      <span class="adesivo adesivo--nome" aria-hidden="true"><svg><use href="#f-pomba"/></svg></span>
+      <label class="rotulo-script" for="campo-nome">Seu nome</label>
+      <input id="campo-nome" class="campo" type="text" maxlength="60" autocomplete="name"
+             placeholder="Ex.: Maria Souza" enterkeyhint="done">
+      <p class="dica">Nome e sobrenome, para a organização saber quem é.</p>
+    </section>
+
+    <section class="postit" id="minhas" hidden aria-live="polite">
+      <span class="adesivo adesivo--postit c-mostarda" aria-hidden="true"><svg><use href="#f-belem"/></svg></span>
+      <h2 class="postit__titulo">Não esquecer de levar</h2>
+      <ul class="minhas__lista" id="minhas-lista"></ul>
+      <p class="dica">Fica salvo só neste aparelho. Trocou de celular? Fale com a organização.</p>
+    </section>
+
+    <nav class="abas" id="abas" aria-label="Categorias"></nav>
+
+    <div id="categorias" aria-busy="true">
+      <p class="carregando">Carregando a lista…</p>
+    </div>
+
+    <p class="resumo" id="resumo"></p>
+  </main>
+
+  <footer class="rodape">
+    <svg class="rodape__monte c-tinta" aria-hidden="true"><use href="#f-monte"/></svg>
+    <span class="rodape__script">Deus é bom o tempo todo</span>
+    <span class="rodape__igreja">Igreja de Deus · Ministério Plenitude do Espírito</span>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/app.js?v=5"></script>
+</body>
+</html>
