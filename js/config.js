@@ -7,9 +7,9 @@ export const CONFIG = {
   supabaseAnonKey: "sb_publishable_hwhq-44xyRku08z5-r0Esg_zXPlLoA2",
 
   evento: {
-    titulo: "Confraternização",   // linha grande, serifada
-    subtitulo: "de fim de ano",    // linha dourada logo abaixo
-    ano: 2026,                     // vai na fitinha
+    titulo: "Réveillon",           // linha grande, letra de pincel
+    subtitulo: "lista de pratos",  // linha mostarda logo abaixo
+    ano: 2027,                     // vai na pincelada mostarda
     // Texto livre; deixe "" para esconder. Ex.: "Quinta, 31/12 · 20h · Templo Sede"
     quando: "",
   },

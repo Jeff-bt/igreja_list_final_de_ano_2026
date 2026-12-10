@@ -153,8 +153,14 @@ function estilo(o) {
   return `--top:${o.top}%;--x:${o.x}px;--w:${o.w ?? 0}px;--rot:${o.rot ?? 0}deg`;
 }
 
-export function montarMural() {
+// Injeta o catálogo de figuras (uma vez). Usado pelo site e pela página que gera a imagem de compartilhamento.
+export function injetarSprite() {
+  if (document.getElementById("f-cruz")) return;
   document.body.insertAdjacentHTML("afterbegin", SPRITE);   // texto fixo nosso, sem dado de usuário
+}
+
+export function montarMural() {
+  injetarSprite();
 
   const mural = document.createElement("div");
   mural.className = "mural";

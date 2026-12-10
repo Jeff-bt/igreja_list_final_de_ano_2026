@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<!--
+  Fonte da imagem de compartilhamento (WhatsApp/Facebook): assets/og-imagem.png, 1200x630.
+  NÃO é publicado (está no .vercelignore). Para regerar depois de mudar algo, veja o README.
+-->
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Nunito:wght@800;900&display=swap">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    html, body { width: 1200px; height: 630px; margin: 0; overflow: hidden; }
+    body { background-attachment: scroll; }
+    .cartaz { position: relative; width: 1200px; height: 630px; display: flex; flex-direction: column; align-items: center; padding-top: 34px; }
+
+    .cartaz .topo__logo { width: 112px; height: 112px; padding: 6px; }
+    .cartaz .topo__igreja { font-size: 17px; margin-top: 10px; }
+    /* faixa cabe no quadrado central (630px): na prévia compacta o WhatsApp corta o centro */
+    .cartaz .pincel { margin-top: 22px; padding: 22px 54px 28px; }
+    .cartaz .topo__linha1 { font-size: 108px; }
+    .cartaz .topo__linha2 { font-size: 20px; margin-top: 10px; }
+    .cartaz .topo__linha2::before, .cartaz .topo__linha2::after { width: 46px; height: 3px; }
+    .cartaz .fita { font-size: 54px; padding: 4px 44px 8px; margin-top: -18px; }
+    .cartaz .topo__script { font-size: 46px; margin-top: 16px; gap: 12px; }
+    .cartaz .coracao { width: 40px; }
+
+    /* figuras nas bordas (o centro fica livre: o WhatsApp às vezes corta a prévia num quadrado central) */
+    .f { position: absolute; }
+    .f svg { width: 100%; height: 100%; display: block; overflow: visible; }
+    .frase { position: absolute; font-size: 34px; }
+  </style>
+</head>
+<body>
+  <div class="cartaz">
+    <span class="f c-tinta"    style="left:60px;  top:40px;  width:50px;  height:80px;  transform:rotate(-6deg)"><svg><use href="#f-cruz"/></svg></span>
+    <span class="f c-tinta"    style="left:56px;  top:128px; width:110px; height:88px;  transform:rotate(-8deg)"><svg><use href="#f-biblia"/></svg></span>
+    <span class="f c-mostarda" style="left:300px; top:60px;  width:34px;  height:56px;  transform:rotate(8deg)"><svg><use href="#f-belem"/></svg></span>
+    <span class="f"            style="left:70px;  top:330px; width:150px; height:92px;  transform:rotate(6deg)"><svg><use href="#f-pao"/></svg></span>
+    <span class="f c-oliva"    style="left:240px; top:470px; width:150px; height:84px;  transform:rotate(-18deg)"><svg><use href="#f-oliveira"/></svg></span>
+    <span class="f c-mostarda" style="left:60px;  top:520px; width:34px;  height:32px"><svg><use href="#f-coracao"/></svg></span>
+    <span class="frase frase--pincel" style="left:40px; top:250px; transform:rotate(-5deg)">Comunhão</span>
+
+    <span class="f c-tinta"    style="right:60px;  top:44px;  width:100px; height:50px"><svg><use href="#f-peixe"/></svg></span>
+    <span class="f c-tinta"    style="right:36px;  top:150px; width:120px; height:90px; transform:rotate(-6deg)"><svg><use href="#f-pomba"/></svg></span>
+    <span class="f c-mostarda" style="right:330px; top:70px;  width:30px;  height:30px"><svg><use href="#f-estrela"/></svg></span>
+    <span class="f c-tinta"    style="right:70px;  top:262px; width:76px;  height:96px; transform:rotate(6deg)"><svg><use href="#f-calice"/></svg></span>
+    <span class="f"            style="right:250px; top:450px; width:50px;  height:100px; transform:rotate(12deg)"><svg><use href="#f-trigo"/></svg></span>
+    <span class="f c-tinta"    style="right:40px;  top:480px; width:170px; height:110px"><svg><use href="#f-monte"/></svg></span>
+    <span class="frase frase--kraft" style="right:36px; top:392px; transform:rotate(4deg)">Gratidão</span>
+
+    <img class="topo__logo" src="../assets/logo.png" alt="">
+    <p class="topo__igreja">Igreja de Deus MPE</p>
+    <div class="pincel">
+      <h1 class="topo__titulo">
+        <span class="topo__linha1">Réveillon</span>
+        <span class="topo__linha2">lista de pratos</span>
+      </h1>
+    </div>
+    <div class="fita">2027</div>
+    <p class="topo__script">escolha o que vai levar
+      <svg class="coracao" viewBox="0 0 24 22"><path d="M12 21S1.5 14 1.5 7.2A5 5 0 0 1 12 5a5 5 0 0 1 10.5 2.2C22.5 14 12 21 12 21Z"/></svg>
+    </p>
+  </div>
+
+  <script type="module">
+    import { injetarSprite } from "../js/mural.js";
+    injetarSprite();
+  </script>
+</body>
+</html>

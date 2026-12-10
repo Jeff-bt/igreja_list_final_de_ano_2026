@@ -1,0 +1,4 @@
+# Arquivos do projeto que NÃO devem ser publicados no site.
+sql/
+ferramentas/
+README.md
